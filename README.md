@@ -1,6 +1,6 @@
-# bem vcard
+# GenLV
 
-![vcard example](https://raw.githubusercontent.com/sbmaxx/bem-vcard-enb/plainjs/example.png)
+![vcard example](https://raw.githubusercontent.com/sbmaxx/GenLV/plainjs/example.png)
 
 Визитная карточка по БЭМ:
 * сборка на [enb](https://github.com/enb-make/enb);
@@ -17,8 +17,8 @@
 
 ##Development
 ```bash
-git clone https://github.com/sbmaxx/bem-vcard-enb.git
-cd bem-vcard-enb
+git clone https://github.com/sbmaxx/GenLV.git
+cd GenLV
 npm install
 npm start
 ```
