@@ -1,4 +1,4 @@
-# prompts
+# deepGan
 
 ![vcard example](https://raw.githubusercontent.com/sbmaxx/GenLV/plainjs/example.png)
 
